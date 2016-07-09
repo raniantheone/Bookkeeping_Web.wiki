@@ -5,6 +5,6 @@ Test Article
 
 ###### Header 06
 
-'''javascript
+'javascript
 var i = 0;
-'''
+'
