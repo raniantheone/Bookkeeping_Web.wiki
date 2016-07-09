@@ -5,6 +5,4 @@ Test Article
 
 ###### Header 06
 
-'javascript
-var i = 0;
-'
+'var i = 0;'
